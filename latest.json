@@ -1,0 +1,7 @@
+{
+ "versionCode": 116,
+ "versionName": "0.2.16",
+ "apk": "SiteScanCapture-116.apk",
+ "sha256": "35e1aab8cb007dc763e4d069ae3f48f576a81bd3995f5cf5d167534a66dc13e1",
+ "notes": "SiteScan Capture full log: keep setup notes (camera mode, OIS) in the header"
+}
